@@ -193,6 +193,7 @@ No. The add-on publishes its own entities. Version 0.1 used [Tasshack dreame-vac
 | [docs/EXTRAS.md](docs/EXTRAS.md) | Schedules, voice packs, speech and other extras |
 | [docs/RULES.md](docs/RULES.md) | Safety rules and config options |
 | [docs/PROTOCOL.md](docs/PROTOCOL.md) | What the robot sends and expects |
+| [docs/DREAME-LOCAL-API.md](docs/DREAME-LOCAL-API.md) | Keeping the Tasshack integration, its entities and cards on the local server |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 ## Development
